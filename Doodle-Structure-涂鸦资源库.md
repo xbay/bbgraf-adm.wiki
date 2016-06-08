@@ -1,5 +1,7 @@
-* steps: (静态步骤图) [{sequence:0,url:http://xx/xx.jpg},{sequence:1,url:http://xx/xx.jpg},...]
-* stopmotions: (逐帧动画图) [{sequence:0,url:http://xx/xx.jpg},{sequence:1,url:http://xx/xx.jpg},...]
+* steps: (静态步骤图) 
+    [{sequence:0,url:http://xx/xx.jpg},{sequence:1,url:http://xx/xx.jpg},...]
+* stopmotions: (逐帧动画图) 
+    [{sequence:0,url:http://xx/xx.jpg},{sequence:1,url:http://xx/xx.jpg},...]
 * avatar: (封面图) http://xx/xx.jpg
 * sound: (声音) http://xx/xx.wav
 * name: (英文名) Prince Frog
